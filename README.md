@@ -269,3 +269,7 @@ rm -rf "$HOME/Library/Application Support/Splash/models"
 - 推理引擎：[paperniuk/splash](https://github.com/paperniuk/splash)
 - 模型：[benthecarman](https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-MLX-6bit)（去审查版及其评测），[RadixArk](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2)（DFlash2 草稿）
 - 量化质量数据：Unsloth 对 MLX 量化的 KLD / 一致率测评
+
+## 许可证
+
+本仓库的脚本和笔记用 [MIT](LICENSE) 许可，随便用。模型权重、Splash-M1、OpenCode、Pi 各有自己的许可证，以它们的为准。
